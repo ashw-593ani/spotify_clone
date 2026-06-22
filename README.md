@@ -17,7 +17,7 @@ A responsive Spotify-inspired music streaming web application built using HTML, 
 * Animated music playback indicator
 * Album cover and song metadata support
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 ### Frontend
 
@@ -55,7 +55,7 @@ Spotify-Clone/
 ```
 
 
-## 🎯 Functionalities Implemented
+##  Functionalities Implemented
 
 ### Music Controls
 
